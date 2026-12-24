@@ -1,151 +1,88 @@
-[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Courier+new&color=%23808080&size=40&width=800&duration=6969&lines=Welcome+to+my+profile!)](https://git.io/typing-svg)
-
-<img src="https://raw.githubusercontent.com/iampavangandhi/iampavangandhi/master/gifs/Hi.gif" width="30px"> **Hey there, I'm Lucas TRAN**
-
-
- **I'm a Biomarker Data Scientist** 
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/lucas-t-b9836283/) 
-[![Website](https://img.shields.io/badge/Website-Visit-green?style=for-the-badge&logo=google-chrome)](https://vanhungtran.github.io)
-[![CV](https://img.shields.io/badge/CV-Download-red?style=for-the-badge&logo=adobe-acrobat-reader)](https://github.com/vanhungtran/vanhungtran/blob/main/CVLucTRAN_01.pdf)
-
----
-
-## 👨‍🔬 About Me
-
-🚀 **Ph.D. in Computational Pathology, Toxicology, Genetics, and Nutrition** with **9 years of experience** in biomarker discovery.
-
-I specialize in utilizing cutting-edge **statistical methods**, **machine learning**, and **deep learning techniques** to identify biomarkers for diagnosing, predicting, and treating diseases. My work involves close collaboration with multidisciplinary teams to translate complex data into actionable insights for precision medicine.
-
-💡 **Core Expertise:**
-- 🧬 Computational Biology & Bioinformatics
-- 📊 Statistical Modeling & Data Analysis
-- 🤖 Machine Learning & Deep Learning
-- 🔬 Biomarker Discovery & Validation
-- 📈 Data Visualization & Reporting
-
----
-
-## 🛠️ Languages and Tools
-
-<p align="left">
-<code><img height="40" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/r/r.png" title="R"></code>
-<code><img height="40" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/python/python.png" title="Python"></code>
-<code><img height="40" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/julia/julia.png" title="Julia"></code>
-<code><img height="40" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/mysql/mysql.png" title="MySQL"></code>
-<code><img height="40" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/git/git.png" title="Git"></code>
-<code><img height="40" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/terminal/terminal.png" title="Terminal"></code>
-</p>
-
----
-
-## 🎯 Featured Projects & Applications
-
-### 📚 **Educational Resources**
-- **[Large Language Models - FAQs E-book](https://bookdown.org/tranhungydhcm/mybook/)**  
-  Comprehensive guide exploring Large Language Models with practical FAQs and implementation examples
-
-- **[Data Analysis Reports](https://vanhungtran.github.io/report/)**  
-  Collection of professional data analysis reports showcasing real-world bioinformatics projects
-
-- **[Rpubs Portfolio](https://rpubs.com/hung/)**  
-  Published R markdown documents featuring statistical analyses and visualizations
-
-### 🚀 **Interactive Web Applications**
-
-- **[MLFeatureselection ShinyApp](https://vanhungtran.shinyapps.io/FSplus/)**  
-  Advanced machine learning tool for feature selection with multiple algorithms and visualization capabilities
-
-- **[FDA Novel Drug Approvals (2015-2025)](https://vanhungtran.shinyapps.io/shiapp/)**  
-  Interactive dashboard tracking FDA drug approvals with comprehensive analytics and trends
-
-### 📦 **R Packages & Tools**
-
-- **[aucmat](https://github.com/vanhungtran/aucmat)** - R Package  
-  Statistical tool for AUC matrix calculations and ROC curve analysis in biomarker research
-
-- **[mestools](https://github.com/vanhungtran/mestools)** - R Package  
-  Collection of useful utilities for data analysis and R package development
-
-- **[FDAplus](https://github.com/vanhungtran/FDAplus)** - R Package  
-  Enhanced tools for FDA drug information retrieval and analysis
-
-- **[RNAseqDataDownloader](https://github.com/vanhungtran/RNAseqDataDownloader)** - R Package  
-  Streamlined RNA-seq data downloading and preprocessing pipeline
-
----
-
-## 💻 Notable Repositories
-
-### 🔬 **Bioinformatics & Computational Biology**
-
-| Repository | Description |
-|------------|-------------|
-| **[CyTOFworkflow](https://github.com/vanhungtran/CyTOFworkflow)** | Complete workflow for CyTOF (mass cytometry) data analysis |
-| **[WGCNAApp](https://github.com/vanhungtran/WGCNAApp)** | Weighted Gene Co-expression Network Analysis application |
-| **[survivalApp](https://github.com/vanhungtran/survivalApp)** | Interactive survival analysis tool with visualization |
-
-### 📊 **Data Science & Machine Learning**
-
-| Repository | Description |
-|------------|-------------|
-| **[machine-learning](https://github.com/vanhungtran/machine-learning)** | Machine learning algorithms and implementations |
-| **[ShrinkageEstimation](https://github.com/vanhungtran/ShrinkageEstimation)** | Interactive learning platform for shrinkage estimators and penalized regression |
-| **[Bayesian-Analysis](https://github.com/vanhungtran/Bayesian-Analysis)** | Bayesian statistical methods and applications |
-| **[BLUP](https://github.com/vanhungtran/BLUP)** | Best Linear Unbiased Prediction implementations |
-
-### 🔧 **Data Engineering & DevOps**
-
-| Repository | Description |
-|------------|-------------|
-| **[airflow-data-pipeline](https://github.com/vanhungtran/airflow-data-pipeline)** | Apache Airflow ETL pipeline implementations |
-| **[CICD](https://github.com/vanhungtran/CICD)** | Continuous Integration and Deployment examples |
-
-### 📱 **Web Development & Visualization**
-
-| Repository | Description |
-|------------|-------------|
-| **[portfolio](https://github.com/vanhungtran/portfolio)** | Personal portfolio website |
-| **[vanhungtran.github.io](https://github.com/vanhungtran/vanhungtran.github.io)** | GitHub Pages personal website |
-| **[uiapp](https://github.com/vanhungtran/uiapp)** | Interactive UI applications |
-| **[interactiveboard](https://github.com/vanhungtran/interactiveboard)** | Interactive data visualization dashboard |
-
-### 🗄️ **Data Resources & APIs**
-
-| Repository | Description |
-|------------|-------------|
-| **[atcddd](https://github.com/vanhungtran/atcddd)** | WHO ATC/DDD Crawler and Parser for drug classification |
-| **[opendata](https://github.com/vanhungtran/opendata)** | Open data resources and analyses |
-| **[geo_epidemiology](https://github.com/vanhungtran/geo_epidemiology)** | Geographic epidemiology analysis tools |
-| **[nCorona2019](https://github.com/vanhungtran/nCorona2019)** | COVID-19 data analysis and visualization |
-
----
-
-## 📊 GitHub Statistics
-
-<p align="center">
-<a href="https://github.com/vanhungtran/github-readme-stats">
-  <img height=200 align="center" src="https://github-readme-stats.vercel.app/api?username=vanhungtran&show_icons=true&theme=radical&count_private=true&include_all_commits=true" />
-</a>
-<a href="https://github.com/vanhungtran/github-readme-stats">
-  <img height=200 align="center" src="https://github-readme-stats.vercel.app/api/top-langs/?username=vanhungtran&layout=compact&theme=radical" />
-</a>
-</p>
-
 <div align="center">
-    <a href="https://git.io/streak-stats">
-        <img src="https://streak-stats.demolab.com/?user=vanhungtran&theme=radical" />
-    </a>
+
+# Lucas V.H. Huynh TRAN, PhD
+
+**Senior Biostatistician · Clinical Biomarkers, Longitudinal Modeling & Translational Multi-Omics**
+
+Davos, Switzerland
+
+[![Website](https://img.shields.io/badge/Website-vanhungtran.github.io-1d4ed8?style=flat-square)](https://vanhungtran.github.io)
+[![CV](https://img.shields.io/badge/CV-PDF-0f766e?style=flat-square)](https://vanhungtran.github.io/CVLucasTRAN.pdf)
+[![ORCID](https://img.shields.io/badge/ORCID-0000--0002--5226--3553-a6ce39?style=flat-square&logo=orcid&logoColor=white)](https://orcid.org/0000-0002-5226-3553)
+[![Google Scholar](https://img.shields.io/badge/Google%20Scholar-Publications-4285F4?style=flat-square&logo=googlescholar&logoColor=white)](https://scholar.google.com/citations?user=eio852UAAAAJ)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Profile-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/lucas-vh-t-b9836283)
+[![RPubs](https://img.shields.io/badge/RPubs-Notes-276DC3?style=flat-square&logo=r&logoColor=white)](https://rpubs.com/hung/)
+[![Email](https://img.shields.io/badge/Email-Contact-334155?style=flat-square&logo=gmail&logoColor=white)](mailto:tranhungydhcm@gmail.com)
+
 </div>
 
 ---
 
-<div align="center">
-  
-### 💬 Let's Connect!
+Senior biostatistician and bioinformatician with over 10 years of experience in clinical and translational research across immunology, oncology, and rare disease. My work covers study design, statistical analysis plans (SAPs), longitudinal and mixed-effects modeling, survival analysis, Bayesian methods, and multi-omics biomarker discovery (RNA-seq, proteomics, cytometry) in R/Bioconductor, SAS, and Python.
 
-*Open to collaborations in biomarker discovery, computational biology, and data science projects*
+---
 
-**⭐️ From [vanhungtran](https://github.com/vanhungtran)**
+### Books & Handbooks
 
-</div>
+| Title | Topic | Links |
+|---|---|---|
+| **Clinical & Omics Data Visualization in R** | Practical Quarto handbook for clinical trial reporting, omics profiling, and multi-panel figures with `cliomicplot` | [Read](https://vanhungtran.github.io/cliomicplot_book/) · [Repo](https://github.com/vanhungtran/cliomicplot_book) |
+| **RforMS** | Mass spectrometry data analysis and proteomics workflows with R and Bioconductor | [Read](https://vanhungtran.github.io/RforMS/) · [Repo](https://github.com/vanhungtran/RforMS) |
+| **PDPKwithR** | Pharmacokinetic and pharmacodynamic (PK/PD) modeling in R | [Read](https://vanhungtran.github.io/PDPKwithR/) · [Repo](https://github.com/vanhungtran/PDPKwithR) |
+
+---
+
+### R Packages
+
+| Package | Summary | Links |
+|---|---|---|
+| **`cliomicplot`** | Publication-ready clinical and multi-omics visualizations in R | [Docs](https://vanhungtran.github.io/cliomicplot/) · [Repo](https://github.com/vanhungtran/cliomicplot) |
+| **`themeset`** | 49 reusable `ggplot2` themes, 14 with matching journal color and fill scales | [Docs](https://vanhungtran.github.io/themeset/) · [Repo](https://github.com/vanhungtran/themeset) |
+| **`OlinkViz`** | Visualization toolkit for Olink NPX proteomics datasets | [Docs](https://vanhungtran.github.io/OlinkViz/) · [Repo](https://github.com/vanhungtran/OlinkViz) |
+| **`atcddd`** | Offline WHO ATC drug classification and Defined Daily Dose (DDD) lookup | [Docs](https://vanhungtran.github.io/atcddd/) · [Repo](https://github.com/vanhungtran/atcddd) |
+| **`aucmat`** | Matrix ROC analysis for high-dimensional biomarkers with DeLong/bootstrap inference and multiplicity adjustment | [Docs](https://vanhungtran.github.io/aucmat/) · [Repo](https://github.com/vanhungtran/aucmat) |
+| **`coverage`** | Confidence interval methods and coverage evaluation for binomial proportions | [Repo](https://github.com/vanhungtran/coverage) |
+| **`latent_pathR`** | Latent variable pathway modeling and scoring in R | [Repo](https://github.com/vanhungtran/latent_pathR) |
+| **`rcreg`** | Random coefficient regression models in R | [Repo](https://github.com/vanhungtran/rcreg) |
+| **`repurp`** | Drug-target network analysis and drug repurposing workflows | [Repo](https://github.com/vanhungtran/repurp) |
+| **`mestools`** | R package development and statistical workflow utilities | [Repo](https://github.com/vanhungtran/mestools) |
+| **`RNAseqDataDownloader`** | Helper package for retrieving public RNA-seq datasets | [Repo](https://github.com/vanhungtran/RNAseqDataDownloader) |
+| **`FDAplus`** | Tools for exploring FDA novel drug approval records | [Repo](https://github.com/vanhungtran/FDAplus) |
+
+---
+
+### Omics Workflows, Apps & Research
+
+| Project | Summary | Links |
+|---|---|---|
+| **Atopic-Dermatitis-Meta-Transcriptomic** | Cross-platform meta-transcriptomic analysis of atopic dermatitis datasets | [Repo](https://github.com/vanhungtran/Atopic-Dermatitis-Meta-Transcriptomic) |
+| **CyTOFworkflow** | Mass cytometry (CyTOF) preprocessing, clustering, and differential abundance workflow | [Site](https://vanhungtran.github.io/CyTOFworkflow/) · [Repo](https://github.com/vanhungtran/CyTOFworkflow) |
+| **Feature Selection Studio (`FSplus`)** | Interactive Shiny app for variable selection (Random Forest, Boruta, RFE, statistical tests) | [App](https://vanhungtran.shinyapps.io/FSplus/) |
+| **ShrinkageEstimation** | Interactive learning platform for shrinkage estimators and penalized regression | [Open](https://vanhungtran.github.io/ShrinkageEstimation/) · [Repo](https://github.com/vanhungtran/ShrinkageEstimation) |
+| **survivalApp** | Shiny interface for Kaplan-Meier curves, log-rank tests, and Cox models | [Repo](https://github.com/vanhungtran/survivalApp) |
+| **WGCNAApp** | Shiny interface for weighted gene co-expression network analysis (WGCNA) | [Repo](https://github.com/vanhungtran/WGCNAApp) |
+| **MsScope** | Automated Python tracker for open-source mass spectrometry tools | [Repo](https://github.com/vanhungtran/MsScope) |
+| **airflow-data-pipeline** | Apache Airflow DAGs for biomedical data processing | [Repo](https://github.com/vanhungtran/airflow-data-pipeline) |
+
+---
+
+### Selected Publications
+
+- Zeiser K, Huber M, Tolkachev V, **Huynh-Tran VH**, et al. (2026). Visibility of lesions and sex matter in atopic dermatitis — cross-sectional results of 1011 patients. *JID Innovations*, 100555. [doi:10.1016/j.xjidi.2026.100555](https://doi.org/10.1016/j.xjidi.2026.100555)
+- Fehr D, **Huynh-Tran VH**, Maintz L, ..., Brüggen M (2025). Deciphering the connection between atopic dermatitis and cardiovascular diseases: analysis of clinical associations and cardiometabolic proteins. *Allergy*, 80(8), 2187–2200. [doi:10.1111/all.16588](https://doi.org/10.1111/all.16588)
+- Höfle J, Trenkner T, Kleist N, ..., **Huynh-Tran VH**, ..., Körner C (2022). Engagement of TRAIL triggers degranulation and IFNγ production in human natural killer cells. *EMBO Reports*, 23(8). [doi:10.15252/embr.202154133](https://doi.org/10.15252/embr.202154133)
+- David I, Ricard A, **Huynh-Tran VH**, Dekkers JCM, Gilbert H (2022). Quality of breeding value predictions from longitudinal analyses, with application to residual feed intake in pigs. *Genetics Selection Evolution*, 54(1), 32. [doi:10.1186/s12711-022-00722-w](https://doi.org/10.1186/s12711-022-00722-w)
+- Schwane V, **Huynh-Tran VH**, Vollmers S, ..., Körner C (2020). Distinct signatures in the receptor repertoire discriminate CD56bright and CD56dim natural killer cells. *Frontiers in Immunology*, 11, 568927. [doi:10.3389/fimmu.2020.568927](https://doi.org/10.3389/fimmu.2020.568927)
+
+Full publication list on [Google Scholar](https://scholar.google.com/citations?user=eio852UAAAAJ).
+
+---
+
+### Technical Stack
+
+| Area | Tools & Methods |
+|---|---|
+| **Biostatistics** | Study design, SAPs, TFLs, longitudinal & mixed-effects models, survival analysis, Bayesian & causal inference, meta-analysis, ICH/GCP, CDISC (SDTM/ADaM) |
+| **Multi-Omics** | Bulk & single-cell RNA-seq (`DESeq2`, `GSVA`, `limma`), proteomics (Olink NPX, mass spectrometry), cytometry (`CyTOF`), pathway & network analysis |
+| **Languages** | R (`tidyverse`, Bioconductor, `Shiny`, `ggplot2`), SAS, Python, Bash, SQL |
+| **Reproducibility** | Quarto, R Markdown, `pkgdown`, Nextflow, Docker/Singularity, SLURM HPC, Git, GitHub Actions |
