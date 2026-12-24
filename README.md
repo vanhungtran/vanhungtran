@@ -1,8 +1,8 @@
 <div align="center">
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&duration=3200&pause=1200&color=60A5FA&center=true&vCenter=true&width=760&lines=Lucas+V.H.+Huynh+TRAN%2C+PhD;Senior+Biostatistician+%7C+Multi-Omics+%26+Biomarkers;R+Package+Developer+%26+Quarto+Author)](https://vanhungtran.github.io)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&duration=3200&pause=1200&color=60A5FA&center=true&vCenter=true&width=820&lines=Lucas+V.H.+Huynh+TRAN%2C+PhD;Senior+Biostatistician+%7C+Clinical+Trials+%26+Biomarkers;R+%2F+SAS+%2F+Python+%7C+CDISC+%26+Translational+Multi-Omics)](https://vanhungtran.github.io)
 
-**Davos, Switzerland · Clinical Biomarkers, Longitudinal Modeling & Translational Multi-Omics**
+**Davos, Switzerland · Senior Biostatistician · Clinical Trials, Regulatory Biostatistics & Translational Multi-Omics**
 
 <p>
   <a href="https://vanhungtran.github.io"><img src="https://img.shields.io/badge/Website-vanhungtran.github.io-1d4ed8?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Website"></a>
@@ -20,12 +20,47 @@
 
 ### About
 
-Senior biostatistician and bioinformatician with over 10 years of experience in clinical and translational research across immunology, oncology, and rare disease. My work covers study design, statistical analysis plans (SAPs), longitudinal and mixed-effects modeling, survival analysis, Bayesian and causal inference, and multi-omics biomarker discovery (RNA-seq, proteomics, cytometry) in R/Bioconductor, SAS, and Python.
+Senior biostatistician with over 10 years of experience across clinical trials, observational registries, and translational biomarker research in immunology, oncology, and rare disease. Experienced in study design, sample size estimation, Statistical Analysis Plans (SAPs), Tables, Figures & Listings (TFLs), CDISC standards (SDTM/ADaM), ICH/GCP compliance, and FDA/EMA submission support, alongside R/Bioconductor, SAS, and Python programming for multi-omics biomarker discovery.
 
-### Languages & Tools
+---
+
+### Clinical Trials & Statistical Expertise
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Phase%20I--III%20Trials-1e293b?style=for-the-badge" alt="Phase I-III Trials">
+  <img src="https://img.shields.io/badge/SAP%20%26%20TFLs-1e293b?style=for-the-badge" alt="SAP and TFLs">
+  <img src="https://img.shields.io/badge/CDISC%20SDTM%20%2F%20ADaM-1e293b?style=for-the-badge" alt="CDISC SDTM ADaM">
+  <img src="https://img.shields.io/badge/ICH%20E9%20%2F%20GCP-1e293b?style=for-the-badge" alt="ICH E9 GCP">
+  <img src="https://img.shields.io/badge/FDA%20%2F%20EMA%20%2F%20PMDA-1e293b?style=for-the-badge" alt="FDA EMA PMDA">
+  <img src="https://img.shields.io/badge/MMRM%20%26%20Mixed%20Models-0f3d5e?style=for-the-badge" alt="MMRM and Mixed Models">
+  <img src="https://img.shields.io/badge/Survival%20%26%20Competing%20Risks-0f3d5e?style=for-the-badge" alt="Survival and Competing Risks">
+  <img src="https://img.shields.io/badge/Bayesian%20%26%20Causal%20Inference-0f3d5e?style=for-the-badge" alt="Bayesian and Causal Inference">
+  <img src="https://img.shields.io/badge/Biomarker%20Stratification-134e4a?style=for-the-badge" alt="Biomarker Stratification">
+  <img src="https://img.shields.io/badge/Multiplicity%20%26%20Meta--Analysis-134e4a?style=for-the-badge" alt="Multiplicity and Meta-Analysis">
+</p>
+
+| Domain | Scope |
+|---|---|
+| **Clinical Trial Biostatistics** | Protocol & endpoint design, sample size and power calculation, SAP authoring and review, TFL specifications and QC, interim/DMC reporting, CRO/FSP oversight |
+| **Regulatory & Standards** | ICH E9 / GCP, CDISC (SDTM, ADaM), audit-ready statistical programming and validation in SAS and R, FDA/EMA/PMDA submission support |
+| **Statistical Modeling** | Longitudinal & mixed-effects models (MMRM, random regression), survival analysis (Kaplan-Meier, Cox PH, competing risks), Bayesian inference, causal inference, ROC/biomarker validation, meta-analysis |
+| **Translational Multi-Omics** | Bulk & single-cell RNA-seq (`DESeq2`, `limma`, `GSVA`), proteomics (Olink NPX, mass spectrometry), mass cytometry (`CyTOF`), patient stratification and mechanism-of-action modeling |
+
+---
+
+### Languages & Platforms
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=r,py,julia,bash,mysql,git,docker,aws,linux,githubactions&theme=dark" alt="Languages and tools" />
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/SAS-BASE%20%7C%20STAT-0766AD?style=for-the-badge&logo=sas&logoColor=white" alt="SAS">
+  <img src="https://img.shields.io/badge/R-tidyverse%20%7C%20Bioconductor%20%7C%20Shiny-276DC3?style=for-the-badge&logo=r&logoColor=white" alt="R">
+  <img src="https://img.shields.io/badge/Quarto-Books%20%26%20Reports-75AADB?style=for-the-badge&logo=quarto&logoColor=white" alt="Quarto">
+  <img src="https://img.shields.io/badge/Nextflow-Pipelines-0DC09D?style=for-the-badge&logo=nextflow&logoColor=white" alt="Nextflow">
+  <img src="https://img.shields.io/badge/SLURM-HPC%20Cluster-334155?style=for-the-badge" alt="SLURM HPC">
+  <img src="https://img.shields.io/badge/Spotfire-Clinical%20Dashboards-0f766e?style=for-the-badge" alt="Spotfire">
 </p>
 
 ---
