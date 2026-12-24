@@ -1,6 +1,6 @@
 <div align="center">
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&duration=3200&pause=1200&color=60A5FA&center=true&vCenter=true&width=820&lines=Lucas+V.H.+Huynh+TRAN%2C+PhD;Senior+Biostatistician+%7C+Clinical+Trials+%26+Biomarkers;R+%2F+SAS+%2F+Python+%7C+CDISC+%26+Translational+Multi-Omics)](https://vanhungtran.github.io)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3200&pause=1200&color=60A5FA&center=true&vCenter=true&width=960&height=55&lines=Lucas+V.H.+Huynh+TRAN%2C+PhD;Senior+Biostatistician+%7C+Clinical+Trials+%26+Biomarkers;R+%C2%B7+SAS+%C2%B7+Python+%7C+CDISC+%26+Translational+Multi-Omics)](https://vanhungtran.github.io)
 
 **Davos, Switzerland · Senior Biostatistician · Clinical Trials, Regulatory Biostatistics & Translational Multi-Omics**
 
