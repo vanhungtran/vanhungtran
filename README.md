@@ -1,24 +1,32 @@
 <div align="center">
 
-# Lucas V.H. Huynh TRAN, PhD
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&duration=3200&pause=1200&color=60A5FA&center=true&vCenter=true&width=760&lines=Lucas+V.H.+Huynh+TRAN%2C+PhD;Senior+Biostatistician+%7C+Multi-Omics+%26+Biomarkers;R+Package+Developer+%26+Quarto+Author)](https://vanhungtran.github.io)
 
-**Senior Biostatistician · Clinical Biomarkers, Longitudinal Modeling & Translational Multi-Omics**
+**Davos, Switzerland · Clinical Biomarkers, Longitudinal Modeling & Translational Multi-Omics**
 
-Davos, Switzerland
-
-[![Website](https://img.shields.io/badge/Website-vanhungtran.github.io-1d4ed8?style=flat-square)](https://vanhungtran.github.io)
-[![CV](https://img.shields.io/badge/CV-PDF-0f766e?style=flat-square)](https://vanhungtran.github.io/CVLucasTRAN.pdf)
-[![ORCID](https://img.shields.io/badge/ORCID-0000--0002--5226--3553-a6ce39?style=flat-square&logo=orcid&logoColor=white)](https://orcid.org/0000-0002-5226-3553)
-[![Google Scholar](https://img.shields.io/badge/Google%20Scholar-Publications-4285F4?style=flat-square&logo=googlescholar&logoColor=white)](https://scholar.google.com/citations?user=eio852UAAAAJ)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Profile-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/lucas-vh-t-b9836283)
-[![RPubs](https://img.shields.io/badge/RPubs-Notes-276DC3?style=flat-square&logo=r&logoColor=white)](https://rpubs.com/hung/)
-[![Email](https://img.shields.io/badge/Email-Contact-334155?style=flat-square&logo=gmail&logoColor=white)](mailto:tranhungydhcm@gmail.com)
+<p>
+  <a href="https://vanhungtran.github.io"><img src="https://img.shields.io/badge/Website-vanhungtran.github.io-1d4ed8?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Website"></a>
+  <a href="https://vanhungtran.github.io/CVLucasTRAN.pdf"><img src="https://img.shields.io/badge/CV-Download%20PDF-0f766e?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" alt="CV"></a>
+  <a href="https://orcid.org/0000-0002-5226-3553"><img src="https://img.shields.io/badge/ORCID-0000--0002--5226--3553-a6ce39?style=for-the-badge&logo=orcid&logoColor=white" alt="ORCID"></a>
+  <a href="https://scholar.google.com/citations?user=eio852UAAAAJ"><img src="https://img.shields.io/badge/Scholar-Publications-4285F4?style=for-the-badge&logo=googlescholar&logoColor=white" alt="Google Scholar"></a>
+  <a href="https://www.linkedin.com/in/lucas-vh-t-b9836283"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="https://rpubs.com/hung/"><img src="https://img.shields.io/badge/RPubs-Notes-276DC3?style=for-the-badge&logo=r&logoColor=white" alt="RPubs"></a>
+  <a href="mailto:tranhungydhcm@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-334155?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
+</p>
 
 </div>
 
 ---
 
-Senior biostatistician and bioinformatician with over 10 years of experience in clinical and translational research across immunology, oncology, and rare disease. My work covers study design, statistical analysis plans (SAPs), longitudinal and mixed-effects modeling, survival analysis, Bayesian methods, and multi-omics biomarker discovery (RNA-seq, proteomics, cytometry) in R/Bioconductor, SAS, and Python.
+### About
+
+Senior biostatistician and bioinformatician with over 10 years of experience in clinical and translational research across immunology, oncology, and rare disease. My work covers study design, statistical analysis plans (SAPs), longitudinal and mixed-effects modeling, survival analysis, Bayesian and causal inference, and multi-omics biomarker discovery (RNA-seq, proteomics, cytometry) in R/Bioconductor, SAS, and Python.
+
+### Languages & Tools
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=r,py,julia,bash,mysql,git,docker,aws,linux,githubactions&theme=dark" alt="Languages and tools" />
+</p>
 
 ---
 
@@ -78,11 +86,13 @@ Full publication list on [Google Scholar](https://scholar.google.com/citations?u
 
 ---
 
-### Technical Stack
+### GitHub Statistics
 
-| Area | Tools & Methods |
-|---|---|
-| **Biostatistics** | Study design, SAPs, TFLs, longitudinal & mixed-effects models, survival analysis, Bayesian & causal inference, meta-analysis, ICH/GCP, CDISC (SDTM/ADaM) |
-| **Multi-Omics** | Bulk & single-cell RNA-seq (`DESeq2`, `GSVA`, `limma`), proteomics (Olink NPX, mass spectrometry), cytometry (`CyTOF`), pathway & network analysis |
-| **Languages** | R (`tidyverse`, Bioconductor, `Shiny`, `ggplot2`), SAS, Python, Bash, SQL |
-| **Reproducibility** | Quarto, R Markdown, `pkgdown`, Nextflow, Docker/Singularity, SLURM HPC, Git, GitHub Actions |
+<p align="center">
+  <img height="175" src="https://github-readme-stats.vercel.app/api?username=vanhungtran&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" alt="GitHub Stats" />
+  <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=vanhungtran&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=vanhungtran&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+</p>
