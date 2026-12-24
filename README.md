@@ -67,45 +67,45 @@ Senior biostatistician with over 10 years of experience across clinical trials, 
 
 ### Books & Handbooks
 
-| Title | Topic | Links |
+| Preview | Title & Topic | Links |
 |---|---|---|
-| **Clinical & Omics Data Visualization in R** | Practical Quarto handbook for clinical trial reporting, omics profiling, and multi-panel figures with `cliomicplot` | [Read](https://vanhungtran.github.io/cliomicplot_book/) · [Repo](https://github.com/vanhungtran/cliomicplot_book) |
-| **RforMS** | Mass spectrometry data analysis and proteomics workflows with R and Bioconductor | [Read](https://vanhungtran.github.io/RforMS/) · [Repo](https://github.com/vanhungtran/RforMS) |
-| **PDPKwithR** | Pharmacokinetic and pharmacodynamic (PK/PD) modeling in R | [Read](https://vanhungtran.github.io/PDPKwithR/) · [Repo](https://github.com/vanhungtran/PDPKwithR) |
+| <a href="https://vanhungtran.github.io/cliomicplot_book/"><img src="assets/cliomicplot_book.svg" width="160" alt="cliomicplot_book"></a> | **Clinical & Omics Data Visualization in R**<br>Practical Quarto handbook for clinical trial reporting, omics profiling, and multi-panel figures with `cliomicplot`. | [Read](https://vanhungtran.github.io/cliomicplot_book/) · [Repo](https://github.com/vanhungtran/cliomicplot_book) |
+| <a href="https://vanhungtran.github.io/RforMS/"><img src="assets/rforms.svg" width="160" alt="RforMS"></a> | **RforMS**<br>Mass spectrometry data analysis and proteomics workflows with R and Bioconductor. | [Read](https://vanhungtran.github.io/RforMS/) · [Repo](https://github.com/vanhungtran/RforMS) |
+| <a href="https://vanhungtran.github.io/PDPKwithR/"><img src="assets/pdpkwithr.svg" width="160" alt="PDPKwithR"></a> | **PDPKwithR**<br>Pharmacokinetic and pharmacodynamic (PK/PD) modeling in R. | [Read](https://vanhungtran.github.io/PDPKwithR/) · [Repo](https://github.com/vanhungtran/PDPKwithR) |
 
 ---
 
 ### R Packages
 
-| Package | Summary | Links |
+| Preview | Package & Summary | Links |
 |---|---|---|
-| **`cliomicplot`** | Publication-ready clinical and multi-omics visualizations in R | [Docs](https://vanhungtran.github.io/cliomicplot/) · [Repo](https://github.com/vanhungtran/cliomicplot) |
-| **`themeset`** | 49 reusable `ggplot2` themes, 14 with matching journal color and fill scales | [Docs](https://vanhungtran.github.io/themeset/) · [Repo](https://github.com/vanhungtran/themeset) |
-| **`OlinkViz`** | Visualization toolkit for Olink NPX proteomics datasets | [Docs](https://vanhungtran.github.io/OlinkViz/) · [Repo](https://github.com/vanhungtran/OlinkViz) |
-| **`atcddd`** | Offline WHO ATC drug classification and Defined Daily Dose (DDD) lookup | [Docs](https://vanhungtran.github.io/atcddd/) · [Repo](https://github.com/vanhungtran/atcddd) |
-| **`aucmat`** | Matrix ROC analysis for high-dimensional biomarkers with DeLong/bootstrap inference and multiplicity adjustment | [Docs](https://vanhungtran.github.io/aucmat/) · [Repo](https://github.com/vanhungtran/aucmat) |
-| **`coverage`** | Confidence interval methods and coverage evaluation for binomial proportions | [Repo](https://github.com/vanhungtran/coverage) |
-| **`latent_pathR`** | Latent variable pathway modeling and scoring in R | [Repo](https://github.com/vanhungtran/latent_pathR) |
-| **`rcreg`** | Random coefficient regression models in R | [Repo](https://github.com/vanhungtran/rcreg) |
-| **`repurp`** | Drug-target network analysis and drug repurposing workflows | [Repo](https://github.com/vanhungtran/repurp) |
-| **`mestools`** | R package development and statistical workflow utilities | [Repo](https://github.com/vanhungtran/mestools) |
-| **`RNAseqDataDownloader`** | Helper package for retrieving public RNA-seq datasets | [Repo](https://github.com/vanhungtran/RNAseqDataDownloader) |
-| **`FDAplus`** | Tools for exploring FDA novel drug approval records | [Repo](https://github.com/vanhungtran/FDAplus) |
+| <a href="https://vanhungtran.github.io/cliomicplot/"><img src="assets/cliomicplot.svg" width="160" alt="cliomicplot"></a> | **`cliomicplot`**<br>Publication-ready clinical and multi-omics visualizations in R. | [Docs](https://vanhungtran.github.io/cliomicplot/) · [Repo](https://github.com/vanhungtran/cliomicplot) |
+| <a href="https://vanhungtran.github.io/themeset/"><img src="assets/themeset.svg" width="160" alt="themeset"></a> | **`themeset`**<br>49 reusable `ggplot2` themes, 14 with matching journal color and fill scales. | [Docs](https://vanhungtran.github.io/themeset/) · [Repo](https://github.com/vanhungtran/themeset) |
+| <a href="https://vanhungtran.github.io/OlinkViz/"><img src="assets/olinkviz.svg" width="160" alt="OlinkViz"></a> | **`OlinkViz`**<br>Visualization toolkit for Olink NPX proteomics datasets. | [Docs](https://vanhungtran.github.io/OlinkViz/) · [Repo](https://github.com/vanhungtran/OlinkViz) |
+| <a href="https://vanhungtran.github.io/atcddd/"><img src="assets/atcddd.svg" width="160" alt="atcddd"></a> | **`atcddd`**<br>Offline WHO ATC drug classification and Defined Daily Dose (DDD) lookup. | [Docs](https://vanhungtran.github.io/atcddd/) · [Repo](https://github.com/vanhungtran/atcddd) |
+| <a href="https://vanhungtran.github.io/aucmat/"><img src="https://raw.githubusercontent.com/vanhungtran/aucmat/main/man/figures/logo.png" width="76" alt="aucmat"></a> | **`aucmat`**<br>Matrix ROC analysis for high-dimensional biomarkers with DeLong/bootstrap inference and multiplicity adjustment. | [Docs](https://vanhungtran.github.io/aucmat/) · [Repo](https://github.com/vanhungtran/aucmat) |
+| <a href="https://github.com/vanhungtran/coverage"><img src="assets/coverage.svg" width="160" alt="coverage"></a> | **`coverage`**<br>Confidence interval methods and coverage evaluation for binomial proportions. | [Repo](https://github.com/vanhungtran/coverage) |
+| <a href="https://github.com/vanhungtran/latent_pathR"><img src="assets/latent_pathr.svg" width="160" alt="latent_pathR"></a> | **`latent_pathR`**<br>Latent variable pathway modeling and scoring in R. | [Repo](https://github.com/vanhungtran/latent_pathR) |
+| <a href="https://github.com/vanhungtran/rcreg"><img src="assets/rcreg.svg" width="160" alt="rcreg"></a> | **`rcreg`**<br>Random coefficient regression models in R. | [Repo](https://github.com/vanhungtran/rcreg) |
+| <a href="https://github.com/vanhungtran/repurp"><img src="assets/repurp.svg" width="160" alt="repurp"></a> | **`repurp`**<br>Drug-target network analysis and drug repurposing workflows. | [Repo](https://github.com/vanhungtran/repurp) |
+| <a href="https://github.com/vanhungtran/mestools"><img src="assets/mestools.svg" width="160" alt="mestools"></a> | **`mestools`**<br>R package development and statistical workflow utilities. | [Repo](https://github.com/vanhungtran/mestools) |
+| <a href="https://github.com/vanhungtran/RNAseqDataDownloader"><img src="assets/rnaseq.svg" width="160" alt="RNAseqDataDownloader"></a> | **`RNAseqDataDownloader`**<br>Helper package for retrieving public RNA-seq datasets. | [Repo](https://github.com/vanhungtran/RNAseqDataDownloader) |
+| <a href="https://github.com/vanhungtran/FDAplus"><img src="https://raw.githubusercontent.com/vanhungtran/vanhungtran.github.io/main/Post/FDAplus.png" width="160" alt="FDAplus"></a> | **`FDAplus`**<br>Tools for exploring FDA novel drug approval records. | [Repo](https://github.com/vanhungtran/FDAplus) |
 
 ---
 
 ### Omics Workflows, Apps & Research
 
-| Project | Summary | Links |
+| Preview | Project & Summary | Links |
 |---|---|---|
-| **Atopic-Dermatitis-Meta-Transcriptomic** | Cross-platform meta-transcriptomic analysis of atopic dermatitis datasets | [Repo](https://github.com/vanhungtran/Atopic-Dermatitis-Meta-Transcriptomic) |
-| **CyTOFworkflow** | Mass cytometry (CyTOF) preprocessing, clustering, and differential abundance workflow | [Site](https://vanhungtran.github.io/CyTOFworkflow/) · [Repo](https://github.com/vanhungtran/CyTOFworkflow) |
-| **Feature Selection Studio (`FSplus`)** | Interactive Shiny app for variable selection (Random Forest, Boruta, RFE, statistical tests) | [App](https://vanhungtran.shinyapps.io/FSplus/) |
-| **ShrinkageEstimation** | Interactive learning platform for shrinkage estimators and penalized regression | [Open](https://vanhungtran.github.io/ShrinkageEstimation/) · [Repo](https://github.com/vanhungtran/ShrinkageEstimation) |
-| **survivalApp** | Shiny interface for Kaplan-Meier curves, log-rank tests, and Cox models | [Repo](https://github.com/vanhungtran/survivalApp) |
-| **WGCNAApp** | Shiny interface for weighted gene co-expression network analysis (WGCNA) | [Repo](https://github.com/vanhungtran/WGCNAApp) |
-| **MsScope** | Automated Python tracker for open-source mass spectrometry tools | [Repo](https://github.com/vanhungtran/MsScope) |
-| **airflow-data-pipeline** | Apache Airflow DAGs for biomedical data processing | [Repo](https://github.com/vanhungtran/airflow-data-pipeline) |
+| <a href="https://github.com/vanhungtran/Atopic-Dermatitis-Meta-Transcriptomic"><img src="https://raw.githubusercontent.com/vanhungtran/vanhungtran.github.io/main/Post/GEO_thumbnail.png" width="160" alt="AD Meta-Transcriptomic"></a> | **Atopic-Dermatitis-Meta-Transcriptomic**<br>Cross-platform meta-transcriptomic analysis of atopic dermatitis datasets. | [Repo](https://github.com/vanhungtran/Atopic-Dermatitis-Meta-Transcriptomic) |
+| <a href="https://vanhungtran.github.io/CyTOFworkflow/"><img src="assets/cytof.svg" width="160" alt="CyTOFworkflow"></a> | **CyTOFworkflow**<br>Mass cytometry (CyTOF) preprocessing, clustering, and differential abundance workflow. | [Site](https://vanhungtran.github.io/CyTOFworkflow/) · [Repo](https://github.com/vanhungtran/CyTOFworkflow) |
+| <a href="https://vanhungtran.shinyapps.io/FSplus/"><img src="https://raw.githubusercontent.com/vanhungtran/vanhungtran.github.io/main/Post/FS.png" width="160" alt="Feature Selection Studio"></a> | **Feature Selection Studio (`FSplus`)**<br>Interactive Shiny app for variable selection (Random Forest, Boruta, RFE, statistical tests). | [App](https://vanhungtran.shinyapps.io/FSplus/) |
+| <a href="https://vanhungtran.github.io/ShrinkageEstimation/"><img src="https://raw.githubusercontent.com/vanhungtran/vanhungtran.github.io/main/Post/shrinkage_Estimators.png" width="160" alt="ShrinkageEstimation"></a> | **ShrinkageEstimation**<br>Interactive learning platform for shrinkage estimators and penalized regression. | [Open](https://vanhungtran.github.io/ShrinkageEstimation/) · [Repo](https://github.com/vanhungtran/ShrinkageEstimation) |
+| <a href="https://github.com/vanhungtran/survivalApp"><img src="assets/survivalapp.svg" width="160" alt="survivalApp"></a> | **survivalApp**<br>Shiny interface for Kaplan-Meier curves, log-rank tests, and Cox models. | [Repo](https://github.com/vanhungtran/survivalApp) |
+| <a href="https://github.com/vanhungtran/WGCNAApp"><img src="assets/wgcnaapp.svg" width="160" alt="WGCNAApp"></a> | **WGCNAApp**<br>Shiny interface for weighted gene co-expression network analysis (WGCNA). | [Repo](https://github.com/vanhungtran/WGCNAApp) |
+| <a href="https://github.com/vanhungtran/MsScope"><img src="assets/msscope.svg" width="160" alt="MsScope"></a> | **MsScope**<br>Automated Python tracker for open-source mass spectrometry tools. | [Repo](https://github.com/vanhungtran/MsScope) |
+| <a href="https://github.com/vanhungtran/airflow-data-pipeline"><img src="assets/airflow.svg" width="160" alt="airflow-data-pipeline"></a> | **airflow-data-pipeline**<br>Apache Airflow DAGs for biomedical data processing. | [Repo](https://github.com/vanhungtran/airflow-data-pipeline) |
 
 ---
 

@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="280" height="140" viewBox="0 0 280 140">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#1e293b"/>
+    </linearGradient>
+  </defs>
+  <rect width="280" height="140" rx="10" fill="url(#bg)" stroke="#334155" stroke-width="1.5"/>
+  <rect x="0" y="0" width="6" height="140" rx="3" fill="#fbbf24"/>
+  <g opacity="0.92"><rect x="160" y="42" width="24" height="18" rx="4" fill="#1e3a5f" stroke="#60a5fa"/>
+       <rect x="198" y="24" width="24" height="18" rx="4" fill="#134e4a" stroke="#2dd4bf"/>
+       <rect x="198" y="60" width="24" height="18" rx="4" fill="#134e4a" stroke="#2dd4bf"/>
+       <rect x="236" y="42" width="24" height="18" rx="4" fill="#312e81" stroke="#a78bfa"/>
+       <line x1="184" y1="48" x2="198" y2="33" stroke="#94a3b8" stroke-width="1.5"/>
+       <line x1="184" y1="54" x2="198" y2="69" stroke="#94a3b8" stroke-width="1.5"/>
+       <line x1="222" y1="33" x2="236" y2="48" stroke="#94a3b8" stroke-width="1.5"/>
+       <line x1="222" y1="69" x2="236" y2="54" stroke="#94a3b8" stroke-width="1.5"/></g>
+  <rect x="18" y="16" width="84" height="18" rx="4" fill="#fbbf24" opacity="0.18"/>
+  <text x="24" y="29" font-family="Segoe UI,Inter,Arial,sans-serif" font-size="10" font-weight="700" fill="#fbbf24" letter-spacing="0.6">PIPELINE</text>
+  <text x="18" y="118" font-family="Consolas,Menlo,monospace" font-size="15" font-weight="700" fill="#f8fafc">airflow-pipeline</text>
+</svg>
